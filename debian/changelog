@@ -1,7 +1,7 @@
-zig-0.15 (0.15.2+dfsg-1) UNRELEASED; urgency=medium
+zig-0.15 (0.15.2+dfsg-1) experimental; urgency=medium
 
   * Initial release. (Closes: #995670: ITP: zig -- General-purpose
     programming language and toolchain for maintaining robust, optimal,
     and reusable software)
 
- -- W. Connor Yates <self@wcyates.xyz>  Thu, 11 Dec 2025 19:14:19 -0500
+ -- W. Connor Yates <self@wcyates.xyz>  Fri, 12 Dec 2025 01:17:47 -0500
