@@ -1,0 +1,1 @@
+zig-${env:ZIG_VERSION}-data: spare-manual-page [usr/share/man/man1/zig-${env:ZIG_VERSION}.1.gz]

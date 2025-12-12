@@ -1,0 +1,13 @@
+Version: 5
+
+# example URIs:
+# https://ziglang.org/download/0.15.0/zig-0.15.0.tar.xz
+# https://ziglang.org/download/0.15.0/zig-0.15.0.tar.xz.minisig
+Source: https://ziglang.org/download/
+Matching-Pattern: .*/zig-(0.15.[0-9\.]*)@ARCHIVE_EXT@
+Dversion-Mangle: s/\+dfsg\d*$//
+Repack: yes
+Repacksuffix: +dfsg
+## FIXME: Tarballs are signed with minisign, which is presently unsupported
+## `upstream/signing-key` has the minisign key to verify the upstream tarballs
+#Pgp-Sig-Url-Mangle: s/$/.minisig/
